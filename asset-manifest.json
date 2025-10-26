@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/social-monitoring-app/static/css/main.67630c94.css",
+    "main.js": "/social-monitoring-app/static/js/main.01df84f0.js",
+    "static/js/453.57e4b777.chunk.js": "/social-monitoring-app/static/js/453.57e4b777.chunk.js",
+    "index.html": "/social-monitoring-app/index.html",
+    "main.67630c94.css.map": "/social-monitoring-app/static/css/main.67630c94.css.map",
+    "main.01df84f0.js.map": "/social-monitoring-app/static/js/main.01df84f0.js.map",
+    "453.57e4b777.chunk.js.map": "/social-monitoring-app/static/js/453.57e4b777.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.67630c94.css",
+    "static/js/main.01df84f0.js"
+  ]
+}
